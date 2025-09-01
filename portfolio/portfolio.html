@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshal Patil - Portfolio</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(120deg, #f0f9ff, #dbeafe, #bfdbfe);
+      background-size: 200% 200%;
+      animation: glow 10s ease infinite;
+    }
+
+    @keyframes glow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .nav {
+      width: 100%;
+      height: 55px;
+      background: royalblue;
+      display: flex;
+      align-items: center;
+      padding-left: 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      z-index: 10;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 25px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .nav a:hover {
+      color: #ffdd57;
+    }
+
+
+    section {
+      padding: 100px 50px;
+    }
+
+
+    .home {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+      min-height: 100vh;
+    }
+
+    .profile-pic {
+      width: 350px;
+      height: 450px;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.03);
+    }
+
+    .text {
+      max-width: 500px;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .text h1 {
+      color: royalblue;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .text h3 {
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    .text p {
+      font-size: 17px;
+      margin-top: 10px;
+      text-align: justify;
+    }
+
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      background: royalblue;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #2563eb;
+    }
+
+    .about {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      max-width: 900px;
+      margin: auto;
+      padding: 40px;
+    }
+
+    .about h2 {
+      color: royalblue;
+      font-size: 30px;
+      margin-bottom: 15px;
+      border-left: 5px solid royalblue;
+      padding-left: 10px;
+    }
+
+    .about p {
+      font-size: 17px;
+      color: #333;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .skills {
+      margin-top: 25px;
+    }
+
+    .skills h3 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .skills ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skills ul li {
+      background: #e0e7ff;
+      color: #222;
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      transition: 0.3s ease;
+    }
+
+    .skills ul li:hover {
+      background: royalblue;
+      color: white;
+    }
+
+  </style>
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+
+  <div class="nav">
+    <a href="#"><i class="fas fa-home"></i> Home</a>
+    <a href="project2.html"><i class="fas fa-user"></i> About</a>
+    <a href="project login.html"><i class="fas fa-envelope"></i> Contact</a>
+  </div>
+  <section class="home" id="home">
+    <div class="profile-pic">
+      <img src="chat.png" alt="Harshal Patil">
+    </div>
+    <div class="text">
+      <h1>Hi, I'm Harshal Patil</h1>
+      <h3>Computer Engineering Student | Future Full Stack Java Developer</h3>
+      <p>
+        I am a passionate and dedicated Computer Engineering student, currently exploring 
+        the world of Java and Web Development. My dream is to become a successful Full Stack 
+        Java Developer and contribute to society by building meaningful and smart technology 
+        solutions. I believe in discipline, consistency, and creativity. 
+        For me, coding is not just a skill — it's passion and a purpose.
+      </p>
+      <a href="#about" class="btn">Know More</a>
+    </div>
+  </section>
+
+
+  <section id="about">
+    <div class="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm <b>Harshal Patil</b>, a first-year Computer Engineering student. 
+        I have a strong interest in <b>Java programming</b>, <b>Data Structures & Algorithms</b>, 
+        and <b>Web Development</b>. I enjoy learning new technologies and working on creative 
+        projects that can bring value to people's lives.
+      </p>
+
+      <div class="skills">
+        <h3>My Skills</h3>
+        <ul>
+          <li>Java Programming & OOP Concepts</li>
+          <li>Web Development (HTML, CSS, JavaScript)</li>
+          <li>SQL & Database Basics</li>
+          <li>Problem Solving (DSA)</li>
+          <li>Graphic Designing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
